@@ -54,7 +54,7 @@ summary::-webkit-details-marker {
   align-items: center;
   gap: 9px;
   color: #8e8996;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: .16em;
 }
@@ -88,7 +88,7 @@ summary::-webkit-details-marker {
 }
 
 .feature-index {
-  font-size: 7px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: .12em;
   color: #9a97a2;
@@ -106,7 +106,7 @@ summary::-webkit-details-marker {
   max-width: 440px;
   margin: 7px 0 0;
   color: #777782;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.8;
 }
 

@@ -72,21 +72,21 @@ export default function Home() {
       <main id="top" className="overflow-hidden">
         <section className="relative mx-auto grid min-h-[650px] max-w-[1320px] items-center gap-2 px-5 pb-16 pt-12 sm:px-8 md:min-h-[680px] md:grid-cols-[.92fr_1.08fr] md:gap-2 md:py-14 lg:px-12 lg:py-16">
           <div className="relative z-10 max-w-[580px] pb-2 pt-2 md:pb-10">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#e9e5dc] bg-white/75 px-3 py-1.5 text-[9px] font-semibold tracking-[.075em] text-[#766d92]">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#e9e5dc] bg-white/75 px-3 py-1.5 text-[10px] font-semibold tracking-[.075em] text-[#766d92]">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#efecff] text-[#7769cb]"><Sparkles size={11} /></span>
               A LITTLE LESS CHAOS. A LOT MORE TOGETHER.
             </div>
             <h1 className="max-w-[620px] text-[clamp(3.25rem,6.5vw,5.8rem)] font-medium leading-[.99] tracking-[-.075em] text-[#171a2e]">
               Everything your family needs. <span className="font-serif font-normal italic tracking-[-.065em] text-[#7062c9]">All tied together.</span>
             </h1>
-            <p className="mt-7 max-w-[460px] text-[14px] leading-[1.85] text-[#73737f] sm:text-[15px]">
+            <p className="mt-7 max-w-[460px] text-[16px] leading-[1.8] text-[#73737f]">
               Meet Tye, your AI-powered family organizer. Bring schedules, tasks, groceries, school events, and family plans together in one intelligent space.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a href="#get-started" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#6255c4] px-6 text-[12px] font-semibold text-white shadow-[0_7px_20px_rgba(98,85,196,.17)] transition-all hover:-translate-y-0.5 hover:bg-[#5144b3]">
+              <a href="#get-started" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#6255c4] px-6 text-[14px] font-semibold text-white shadow-[0_7px_20px_rgba(98,85,196,.17)] transition-all hover:-translate-y-0.5 hover:bg-[#5144b3]">
                 Get started <ArrowRight size={15} />
               </a>
-              <a href="#features" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#e7e4dd] bg-white/60 px-6 text-[12px] font-semibold text-[#565764] transition-all hover:border-[#d8d2f3] hover:bg-white">
+              <a href="#features" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#e7e4dd] bg-white/60 px-6 text-[14px] font-semibold text-[#565764] transition-all hover:border-[#d8d2f3] hover:bg-white">
                 Discover Tye <ArrowDownRight size={15} />
               </a>
             </div>
@@ -97,14 +97,14 @@ export default function Home() {
                 <i className="flex h-7 w-7 items-center justify-center rounded-full border-2 border-[#faf9f6] bg-[#f3e8cb] text-[8px] font-semibold not-italic text-[#907444]">E</i>
                 <i className="flex h-7 w-7 items-center justify-center rounded-full border-2 border-[#faf9f6] bg-[#deeee5] text-[8px] font-semibold not-italic text-[#507763]">L</i>
               </span>
-              <span className="text-[9px] text-[#8a8993]">Made for all the people who make a family.</span>
+              <span className="text-[12px] text-[#8a8993]">Made for all the people who make a family.</span>
             </div>
           </div>
 
           <div className="relative -mx-2 mt-3 md:mx-0 md:mt-0">
             <HeroIllustration />
           </div>
-          <a href="#why-tye" className="absolute bottom-6 left-12 hidden items-center gap-2 text-[9px] font-medium tracking-[.08em] text-[#a09da6] transition-colors hover:text-[#6255c4] md:inline-flex">
+          <a href="#why-tye" className="absolute bottom-6 left-12 hidden items-center gap-2 text-[11px] font-medium tracking-[.08em] text-[#a09da6] transition-colors hover:text-[#6255c4] md:inline-flex">
             SCROLL A LITTLE <span className="h-px w-8 bg-[#c9c5cf]" />
           </a>
         </section>
@@ -116,12 +116,12 @@ export default function Home() {
               <h2 className="mt-5 max-w-[490px] text-[clamp(2.5rem,4.6vw,4.1rem)] font-medium leading-[1.06] tracking-[-.065em] text-[#222333]">
                 Family life is busy enough. <span className="font-serif font-normal italic text-[#786bc9]">Staying organized shouldn&apos;t be.</span>
               </h2>
-              <p className="mt-6 max-w-[410px] text-[12px] leading-[1.85] text-[#7d7b80]">
+              <p className="mt-6 max-w-[410px] text-[15px] leading-[1.8] text-[#7d7b80]">
                 The plans that hold a family together are everywhere. In apps, on notes, in texts, and in someone&apos;s head. No wonder it&apos;s hard to keep up.
               </p>
               <ul className="mt-7 space-y-3.5">
                 {painPoints.map((point) => (
-                  <li key={point} className="flex items-center gap-3 text-[10px] text-[#62626d] sm:text-[11px]">
+                  <li key={point} className="flex items-center gap-3 text-[14px] leading-[1.5] text-[#62626d]">
                     <span className="flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full bg-white text-[#b67d69]"><span className="h-1.5 w-1.5 rounded-full bg-[#d39179]" /></span>
                     {point}
                   </li>
@@ -161,7 +161,7 @@ export default function Home() {
               </div>
               <div className="relative z-10 mx-auto flex max-w-[430px] items-center justify-center gap-2 border-t border-[#ece9e2] pt-4 text-center">
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#eeebfb] text-[#7062c7]"><Sparkles size={12} /></span>
-                <p className="m-0 text-[9px] leading-relaxed text-[#777681]">Tye brings the scattered pieces into one shared picture.</p>
+                <p className="m-0 text-[12px] leading-relaxed text-[#777681]">Tye brings the scattered pieces into one shared picture.</p>
               </div>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function Home() {
             <h2 className="mt-5 text-[clamp(2.5rem,4.8vw,4.25rem)] font-medium leading-[1.04] tracking-[-.065em] text-[#202232]">
               One place for everything that makes a family, <span className="font-serif font-normal italic text-[#7467c7]">a family.</span>
             </h2>
-            <p className="mx-auto mt-5 max-w-[500px] text-[12px] leading-[1.8] text-[#85848e]">
+            <p className="mx-auto mt-5 max-w-[500px] text-[15px] leading-[1.8] text-[#85848e]">
               All the little things that make up a lot of life, thoughtfully brought together.
             </p>
           </div>
@@ -227,12 +227,12 @@ export default function Home() {
               <h2 className="mt-5 max-w-[570px] text-[clamp(2.65rem,5vw,4.5rem)] font-medium leading-[1.03] tracking-[-.065em]">
                 More than organization. <span className="font-serif font-normal italic text-[#c4b9ff]">A little intelligence</span> behind every family decision.
               </h2>
-              <p className="mt-6 max-w-[470px] text-[12px] leading-[1.9] text-white/65">
+              <p className="mt-6 max-w-[470px] text-[15px] leading-[1.8] text-white/70">
                 Tye is designed to understand the rhythm of your family: the routines, preferences, responsibilities, and plans that shape everyday life.
               </p>
               <div className="mt-7 flex items-start gap-3 border-l border-[#b9aefa]/60 pl-4">
                 <Sparkles size={15} className="mt-0.5 shrink-0 text-[#c4b9ff]" />
-                <p className="m-0 max-w-[420px] text-[10px] leading-[1.75] text-white/75">Not another thing to manage. A thoughtful companion that helps the things you already manage make more sense together.</p>
+                <p className="m-0 max-w-[420px] text-[13px] leading-[1.75] text-white/80">Not another thing to manage. A thoughtful companion that helps the things you already manage make more sense together.</p>
               </div>
             </div>
 
@@ -242,9 +242,9 @@ export default function Home() {
                 <div className="flex items-center justify-between border-b border-white/10 pb-4">
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#7769d2] text-white"><Sparkles size={15} /></span>
-                    <span><strong className="block text-[10px] font-semibold">A little help from Tye</strong><small className="mt-0.5 block text-[8px] text-white/45">A more connected kind of thinking</small></span>
+                    <span><strong className="block text-[12px] font-semibold">A little help from Tye</strong><small className="mt-0.5 block text-[10px] text-white/65">A more connected kind of thinking</small></span>
                   </div>
-                  <span className="flex items-center gap-1.5 text-[8px] text-white/45"><i className="h-1.5 w-1.5 rounded-full bg-[#8fc89d]" /> Here when you need me</span>
+                  <span className="flex items-center gap-1.5 text-[10px] text-white/65"><i className="h-1.5 w-1.5 rounded-full bg-[#8fc89d]" /> Here when you need me</span>
                 </div>
                 <div className="space-y-3 py-5">
                   {aiExamples.map((example, index) => (
@@ -252,16 +252,16 @@ export default function Home() {
                       <span className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg ${index === 0 ? "bg-[#f2e8ff] text-[#7565c5]" : index === 1 ? "bg-[#e6f0e8] text-[#648b70]" : index === 2 ? "bg-[#fff0e7] text-[#bc7b61]" : "bg-[#e4edf3] text-[#62819a]"}`}>
                         {index === 0 ? <Clock3 size={12} /> : index === 1 ? <ShoppingBasket size={12} /> : index === 2 ? <School size={12} /> : <CalendarDays size={12} />}
                       </span>
-                      <p className="m-0 rounded-xl border border-white/[.08] bg-white/[.065] px-3 py-2.5 text-[8px] leading-[1.7] text-white/75 sm:text-[9px]">{example}</p>
+                      <p className="m-0 rounded-xl border border-white/[.08] bg-white/[.065] px-3 py-2.5 text-[11px] leading-[1.65] text-white/85">{example}</p>
                     </div>
                   ))}
                 </div>
-                <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-[#161433]/55 px-3 py-2.5 text-[8px] text-white/35">
+                <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-[#161433]/55 px-3 py-2.5 text-[10px] text-white/55">
                   <MessageCircle size={13} /> Ask about the week, the list, or anything in between...
                   <span className="ml-auto flex h-6 w-6 items-center justify-center rounded-lg bg-[#7567ce] text-white"><ArrowUpRight size={12} /></span>
                 </div>
               </div>
-              <p className="mt-4 flex items-center justify-center gap-2 text-center text-[8px] tracking-[.06em] text-white/40"><Sparkles size={11} className="text-[#b8adf2]" /> PROACTIVE BY DESIGN. ALWAYS ON YOUR FAMILY&apos;S SIDE.</p>
+              <p className="mt-4 flex items-center justify-center gap-2 text-center text-[10px] tracking-[.06em] text-white/60"><Sparkles size={12} className="text-[#b8adf2]" /> PROACTIVE BY DESIGN. ALWAYS ON YOUR FAMILY&apos;S SIDE.</p>
             </div>
           </div>
         </section>
@@ -270,7 +270,7 @@ export default function Home() {
           <div className="text-center">
             <p className="section-eyebrow justify-center"><span /> SIMPLE BY DESIGN</p>
             <h2 className="mt-5 text-[clamp(2.5rem,4.6vw,4rem)] font-medium leading-[1.05] tracking-[-.065em] text-[#202232]">A simpler way to manage family life.</h2>
-            <p className="mx-auto mt-4 max-w-[430px] text-[11px] leading-[1.8] text-[#86858e]">A little less keeping track. A little more being together.</p>
+            <p className="mx-auto mt-4 max-w-[430px] text-[14px] leading-[1.8] text-[#86858e]">A little less keeping track. A little more being together.</p>
           </div>
           <div className="relative mt-14 grid gap-10 md:grid-cols-3 md:gap-7">
             <div className="absolute left-[17%] right-[17%] top-7 hidden h-px bg-[#e7e3da] md:block" />
@@ -283,7 +283,7 @@ export default function Home() {
                 <span className={`flex h-14 w-14 items-center justify-center rounded-[18px] border-[5px] border-[#faf9f6] ${step.tone}`}>{step.icon}</span>
                 <span className="mt-5 text-[8px] font-bold tracking-[.14em] text-[#a19fa8]">STEP {step.number}</span>
                 <h3 className="mb-0 mt-2 text-[15px] font-semibold tracking-[-.03em] text-[#333440]">{step.title}</h3>
-                <p className="mb-0 mt-2 max-w-[260px] text-[10px] leading-[1.8] text-[#85848e]">{step.text}</p>
+                <p className="mb-0 mt-2 max-w-[280px] text-[14px] leading-[1.8] text-[#777681]">{step.text}</p>
               </article>
             ))}
           </div>
@@ -324,11 +324,11 @@ export default function Home() {
                 We&apos;re building the <span className="font-serif font-normal italic text-[#7669c7]">operating system</span> for family life.
               </h2>
               <div className="mt-7 grid gap-5 sm:grid-cols-2">
-                <p className="m-0 text-[11px] leading-[1.9] text-[#75747f]">Tye is built around a simple belief: managing family life should not feel like managing a dozen different apps.</p>
-                <p className="m-0 text-[11px] leading-[1.9] text-[#75747f]">We envision a future where schedules, routines, responsibilities, and preferences come together in one intelligent space.</p>
+                <p className="m-0 text-[14px] leading-[1.8] text-[#686773]">Tye is built around a simple belief: managing family life should not feel like managing a dozen different apps.</p>
+                <p className="m-0 text-[14px] leading-[1.8] text-[#686773]">We envision a future where schedules, routines, responsibilities, and preferences come together in one intelligent space.</p>
               </div>
-              <p className="mt-5 max-w-[640px] text-[11px] leading-[1.9] text-[#75747f]">A place that doesn&apos;t just help you organize life, but understands it, anticipates what comes next, and helps bring everything together.</p>
-              <div className="mt-7 flex items-center gap-2 text-[9px] font-semibold tracking-[.08em] text-[#7164c1]"><span className="h-px w-7 bg-[#aa9fe0]" /> TYE — TIE EVERYTHING TOGETHER.</div>
+              <p className="mt-5 max-w-[640px] text-[14px] leading-[1.8] text-[#686773]">A place that doesn&apos;t just help you organize life, but understands it, anticipates what comes next, and helps bring everything together.</p>
+              <div className="mt-7 flex items-center gap-2 text-[11px] font-semibold tracking-[.08em] text-[#7164c1]"><span className="h-px w-7 bg-[#aa9fe0]" /> TYE — TIE EVERYTHING TOGETHER.</div>
             </div>
           </div>
         </section>
@@ -337,17 +337,17 @@ export default function Home() {
           <div>
             <p className="section-eyebrow"><span /> GOOD QUESTIONS</p>
             <h2 className="mt-5 max-w-[400px] text-[clamp(2.5rem,4.5vw,3.9rem)] font-medium leading-[1.04] tracking-[-.065em] text-[#202232]">A few things you might be wondering.</h2>
-            <p className="mt-5 max-w-[340px] text-[11px] leading-[1.8] text-[#85848e]">Still curious? We&apos;d love to hear what matters to your family.</p>
-            <a href="mailto:help@gettye.com?subject=A%20question%20about%20Tye" className="mt-5 inline-flex items-center gap-2 text-[10px] font-semibold text-[#6b5ec2] hover:text-[#4e42ac]">Talk to us <ArrowUpRight size={13} /></a>
+            <p className="mt-5 max-w-[340px] text-[14px] leading-[1.8] text-[#777681]">Still curious? We&apos;d love to hear what matters to your family.</p>
+            <a href="mailto:help@gettye.com?subject=A%20question%20about%20Tye" className="mt-5 inline-flex items-center gap-2 text-[14px] font-semibold text-[#6b5ec2] hover:text-[#4e42ac]">Talk to us <ArrowUpRight size={15} /></a>
           </div>
           <div className="divide-y divide-[#eae8e5] border-y border-[#eae8e5]">
             {faqs.map((faq) => (
               <details key={faq.question} className="group py-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[12px] font-semibold text-[#383944] marker:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-semibold text-[#383944] marker:hidden">
                   {faq.question}
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#e7e5e9] text-[#8176c8] transition-transform group-open:rotate-45"><ArrowUpRight size={14} /></span>
                 </summary>
-                <p className="mb-0 mt-3 max-w-[620px] pr-10 text-[10px] leading-[1.85] text-[#7c7b85]">{faq.answer}</p>
+                <p className="mb-0 mt-3 max-w-[620px] pr-10 text-[14px] leading-[1.8] text-[#686773]">{faq.answer}</p>
               </details>
             ))}
           </div>
@@ -359,11 +359,11 @@ export default function Home() {
             <span className="closing-orbit absolute -right-14 -bottom-44 h-[390px] w-[390px] rounded-full border border-white/10" />
             <span className="closing-orbit absolute right-[14%] top-[-170px] h-[300px] w-[300px] rounded-full border border-white/[.07]" />
             <span className="relative mx-auto flex h-12 w-12 items-center justify-center rounded-2xl border border-white/20 bg-white/10"><Sparkles size={19} /></span>
-            <p className="relative mt-5 text-[8px] font-bold tracking-[.18em] text-white/60">A LITTLE MORE ROOM FOR WHAT MATTERS</p>
+            <p className="relative mt-5 text-[10px] font-bold tracking-[.18em] text-white/70">A LITTLE MORE ROOM FOR WHAT MATTERS</p>
             <h2 className="relative mx-auto mt-4 max-w-[750px] text-[clamp(2.7rem,6vw,5.2rem)] font-medium leading-[1] tracking-[-.07em]">Bring your family life <span className="font-serif font-normal italic text-[#dcd6ff]">together.</span></h2>
-            <p className="relative mx-auto mt-5 max-w-[420px] text-[12px] leading-[1.8] text-white/75">Less coordination. Less confusion. More time for what matters.</p>
-            <a href="mailto:help@gettye.com?subject=I%27d%20like%20to%20learn%20about%20Tye" className="relative mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 text-[11px] font-semibold text-[#5548b5] transition-all hover:-translate-y-0.5 hover:bg-[#f4f1ff]">Get started <ArrowRight size={15} /></a>
-            <p className="relative mb-0 mt-4 text-[8px] text-white/45">Tye is taking shape. Say hello and we&apos;ll keep you in the loop.</p>
+            <p className="relative mx-auto mt-5 max-w-[420px] text-[15px] leading-[1.8] text-white/85">Less coordination. Less confusion. More time for what matters.</p>
+            <a href="mailto:help@gettye.com?subject=I%27d%20like%20to%20learn%20about%20Tye" className="relative mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 text-[14px] font-semibold text-[#5548b5] transition-all hover:-translate-y-0.5 hover:bg-[#f4f1ff]">Get started <ArrowRight size={15} /></a>
+            <p className="relative mb-0 mt-4 text-[12px] text-white/65">Tye is taking shape. Say hello and we&apos;ll keep you in the loop.</p>
           </div>
         </section>
       </main>
