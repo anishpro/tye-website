@@ -73,7 +73,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <aside className={`sidebar${mobileOpen ? " sidebar-open" : ""}`}>
         <div className="brand-row">
           <Link href="/" className="brand-lockup" onClick={() => setMobileOpen(false)} aria-label="Tye home">
-            <Image src="/images/tye-logo.png" alt="Tye" width={48} height={40} priority />
+            <Image src="/logo/tye-logo.png" alt="Tye" width={48} height={40} loading="eager" />
           </Link>
           <button className="icon-button sidebar-toggle" aria-label="Collapse sidebar" onClick={() => setCollapsed(!collapsed)}>
             <PanelLeftClose size={17} />
